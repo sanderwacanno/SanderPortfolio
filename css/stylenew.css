@@ -15,8 +15,9 @@
 } */
 
 body{
-    /* background: rgb(26, 7, 44); */
+    background: rgb(26 7 44 / 34%);
     background-image: url('../content/landscape2.png');
+    background-blend-mode: multiply;
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center;
@@ -89,6 +90,7 @@ header section a {
 header img:first-of-type {
     height: 2em;
     width: auto;
+    filter: brightness(0%);
 }
 
 /* scrollbar */
@@ -253,6 +255,10 @@ li {
     padding-bottom: 1em;
 }
 
+.windowarticle p {
+    padding-left: 1em;
+}
+
 .window ul {
     list-style-type: square;
 }
@@ -300,12 +306,12 @@ li {
     padding-left: 0.25em;
     padding-right: 0.25em;
     image-rendering: pixelated;
-    height: 1.2em;
+    height: 1.4em;
     width: auto;
 }
 
 .windowbar h2 {
-    font-size: 1.2em;
+    font-size: 1.4em;
     font-weight: 500;
     /* text-decoration: none; */
 }
@@ -460,26 +466,28 @@ li {
 }
 
 #logotext {
-    color: white;
+    color: rgb(0, 0, 0);
     text-decoration: none;
 }
 
-.video {
-    position: relative;
-    width: 100%;
-    padding-bottom: 56.25%;
-    height: 0;
-    overflow: hidden;
+
+
+@media only screen and (min-width: 769px) {
+    .video {
+        width: 560px;
+        height: 315px;
+    }
 }
 
-.video iframe {
+
+/* .video iframe {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     border: 0;
-}
+} */
 
 #rotterdamsite {
     width: 80%;
@@ -498,3 +506,4 @@ footer{
         font-family: LeviWindows;
     } 
 }
+
