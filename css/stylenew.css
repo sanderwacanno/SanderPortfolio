@@ -379,6 +379,21 @@ li {
     }
 }
 
+.spacedpics {
+    height: 20vw;
+    width: auto;
+    max-width: 100%;
+    padding: 0.5em;
+}
+
+@media only screen and (max-width: 600px) {
+    .spacedpics {
+        height: 50vw;
+        width: auto;
+        padding: 0.5em;
+    }
+}
+
 #logoimgtext {
     display: flex;
     align-items: center;
