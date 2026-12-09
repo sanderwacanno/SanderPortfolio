@@ -200,6 +200,19 @@ li {
     margin-right: 0.5em;
 }
 
+@media only screen and (max-width: 600px) {
+    .nexttoeachspaced {
+        overflow-x: auto;
+        white-space: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .nexttoeachspaced > img {
+    margin-left: 0em;
+    margin-right: 0em;
+}
+}
+
 .threespaced {
     display: flex;
     justify-content: center;
