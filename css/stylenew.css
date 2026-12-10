@@ -56,6 +56,7 @@ header section {
     font-size: clamp(1em, 2.5vw, 1.8em);
     gap: 1em;
     justify-items: center;
+    align-items: center;
     color: rgb(255, 255, 255);
     font-family: var(--main-text-font);
     text-decoration: underline bold;
