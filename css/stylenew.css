@@ -225,6 +225,17 @@ li {
     align-items: center;
 }
 
+
+@media only screen and (max-width: 768px) {
+    .threespaced{ 
+        display: block;
+    }
+
+    .threespaced div{
+        width: 100%;
+    }
+}
+
 /* .threespaced div img {
     max-width: 100%;
     height: auto;
@@ -463,6 +474,24 @@ li {
     }
 }
 
+.spacedpicssmall{
+    height: 10vw;
+    width: auto;
+    max-width: 100%;
+    padding: 0.5em;
+    image-rendering: pixelated;
+}
+
+@media only screen and (max-width: 600px) {
+    .spacedpicssmall {
+        height: 30vw;
+        width: auto;
+        padding: 0.5em;
+        image-rendering: pixelated;
+    }
+}
+
+
 .spacedpicstall {
     height: 15vw;
     width: auto;
@@ -479,6 +508,7 @@ li {
 }
 
 #logoimgtext {
+    padding-left: 0.25em;
     display: flex;
     align-items: center;
 }
@@ -605,6 +635,11 @@ footer p{
     #contactwindow {
         font-family: LeviWindows;
     } 
+}
+
+#contactwindow svg{
+    height: 1em;
+    width: auto;
 }
 
 /* @media only screen and (max-width: 735px) {
