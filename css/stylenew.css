@@ -213,6 +213,35 @@ li {
 }
 }
 
+.nexttoeachindex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nexttoeachindex > section {
+    margin: 0.5em;
+}
+
+.nexttoeachindex section:nth-of-type(2) > img{
+    width: auto;
+    height: 20vw;
+}
+
+@media only screen and (max-width: 600px) {
+    .nexttoeachindex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    }
+    
+    .nexttoeachindex section:nth-of-type(2) > img{
+        width: 50vw;
+        height: auto;
+    }
+}
+
 .threespaced {
     display: flex;
     justify-content: center;
